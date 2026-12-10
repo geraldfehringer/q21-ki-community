@@ -1,3 +1,9 @@
+.workshop-date {
+  color: #f4bf9e;
+  font-size: clamp(1rem, 1.35vw, 1.25rem);
+  font-weight: 650;
+}
+
 .winter,
 .contact {
   width: min(90%, 1530px);
@@ -114,9 +120,7 @@
 
 .winter-access:hover, .contact-body nav a:hover { color: white; }
 
-.poll-note a { text-decoration: underline; text-underline-offset: .18em; }
-
-.poll-note {
+.meeting-note {
   max-width: 45ch;
   margin-top: .8rem;
   color: #c3babd;
@@ -363,6 +367,7 @@
 }
 
 @media (max-width: 700px) {
+  .hero .observatory { grid-row: auto; }
   .winter, .contact { width: 89%; }
   .bench { grid-template-columns: minmax(0, 1fr); }
   .winter-copy { padding: clamp(1.15rem, 5vw, 2rem); }

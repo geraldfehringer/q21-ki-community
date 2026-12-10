@@ -17,6 +17,7 @@ PUBLIC_FILES = (
     "assets/observatorium/quiz.css",
     "assets/observatorium/quiz.js",
     "assets/observatorium/zeichen.svg",
+    "assets/observatorium/gluehwein-werkstatt.png",
     "assets/observatorium/quartier.webp",
     "assets/observatorium/gerald-fehringer.webp",
     "assets/observatorium/gerald-fehringer-siebdruck.webp",
